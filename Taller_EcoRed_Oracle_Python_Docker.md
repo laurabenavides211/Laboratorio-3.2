@@ -263,6 +263,8 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
+<img width="562" height="188" alt="image" src="https://github.com/user-attachments/assets/7f057851-9bd4-492d-b6f7-07c70bc6283e" />
+
 <img width="909" height="422" alt="image" src="https://github.com/user-attachments/assets/4c6e9eb6-c23d-4891-85c0-1c269e670751" />
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
@@ -279,6 +281,7 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Sector | Reciclaje |
 
 Pulsa **Guardar empresa**.
+<img width="1453" height="984" alt="image" src="https://github.com/user-attachments/assets/7e8999fa-a3bd-4f0a-a1e7-fae8d08e5c1c" />
 
 ### Paso 4.4. Registrar un material
 
@@ -293,6 +296,8 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1298" height="729" alt="image" src="https://github.com/user-attachments/assets/5927d2d1-22ec-4a0c-aaae-5a2705b4feff" />
+
 
 ### Paso 4.5. Verificar la información en Oracle
 
