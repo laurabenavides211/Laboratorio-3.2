@@ -78,13 +78,12 @@ ADMIN se utiliza solamente para preparar el usuario y sus permisos. ECORED será
 
 Sin cerrar la sesión de ADMIN, abre **Administration > Database Users** en Database Actions. Localiza ECORED, edita el usuario, activa **Web Access** y guarda. Verifica que aparezca **REST Enabled** y copia la URL de acceso que aparece en la tarjeta del usuario.
 <img width="370" height="309" alt="image" src="https://github.com/user-attachments/assets/9da0451f-6cb9-4bde-8fe1-7b97cc390350" />
-
-
+<img width="435" height="432" alt="image" src="https://github.com/user-attachments/assets/3f214cc4-123a-4539-abc4-b38e65e75d34" />
+<img width="428" height="328" alt="image" src="https://github.com/user-attachments/assets/a89727e7-44e1-4ba5-ba52-e2b1140f4418" />
 > 🎥 **Video de apoyo:** Creación Usuario Ecored y activar acceso web.
 >
-> [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/c318aa37f94a4083a7c1ba9152fd332a)
-> <img width="435" height="432" alt="image" src="https://github.com/user-attachments/assets/3f214cc4-123a-4539-abc4-b38e65e75d34" />
-<img width="428" height="328" alt="image" src="https://github.com/user-attachments/assets/a89727e7-44e1-4ba5-ba52-e2b1140f4418" />
+> [Ver video del procedimiento (5 minutos)]
+> (https://www.loom.com/share/c318aa37f94a4083a7c1ba9152fd332a)
 
 
 
