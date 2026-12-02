@@ -1,4 +1,4 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker  -  Laura Daniela BEnavides Rodriguez
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker  -  Laura Daniela Benavides Rodriguez
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
@@ -169,6 +169,10 @@ git clone https://github.com/adanbeltran/ecored-oracle.git
 cd ecored-oracle
 code .
 ```
+<img width="948" height="825" alt="image" src="https://github.com/user-attachments/assets/b73bc2fd-36f7-4dcb-a66d-7bdfe227720d" />
+<img width="469" height="446" alt="image" src="https://github.com/user-attachments/assets/7350770e-469b-40c2-bfd7-edb2b8c854a4" />
+
+
 
 ### Paso 2.2. Identificar los archivos
 
