@@ -263,6 +263,7 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
+<img width="909" height="422" alt="image" src="https://github.com/user-attachments/assets/4c6e9eb6-c23d-4891-85c0-1c269e670751" />
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
