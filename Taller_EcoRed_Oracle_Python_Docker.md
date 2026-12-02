@@ -365,9 +365,14 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
+<img width="1485" height="1001" alt="image" src="https://github.com/user-attachments/assets/ec8ee394-0bdd-4c8d-8600-b436b88b7d5f" />
+
+
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
+
+¡Paso EXITOSOO!
 
 ### Paso 5.5. Comprobar la persistencia de los datos
 
