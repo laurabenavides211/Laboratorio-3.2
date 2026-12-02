@@ -142,6 +142,8 @@ CREATE TABLE empresas (
 
 ```
 <img width="414" height="376" alt="image" src="https://github.com/user-attachments/assets/ee5c9ff6-a243-484a-abf3-567a81a275c8" />
+
+
 ```sql
 CREATE TABLE materiales (
     id_material NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
