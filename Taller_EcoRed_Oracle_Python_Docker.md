@@ -234,6 +234,8 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
+<img width="1770" height="354" alt="image" src="https://github.com/user-attachments/assets/d5245094-adab-4837-a15d-6c999f14a564" />
+
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
@@ -245,6 +247,8 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+<img width="1405" height="990" alt="image" src="https://github.com/user-attachments/assets/88824323-494c-46c3-86f3-ef7e407308d7" />
+
 
 ### Paso 4.2. Ejecutar el backend
 
