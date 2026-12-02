@@ -339,6 +339,8 @@ CMD ["python", "app.py"]
 ```
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
+<img width="1155" height="493" alt="image" src="https://github.com/user-attachments/assets/a1cb477c-8e04-4f3a-9458-02f7b8a399c4" />
+
 
 ### Paso 5.2. Construir la imagen
 
