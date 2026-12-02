@@ -174,7 +174,7 @@ SELECT table_name FROM user_tables
 WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ```
 
-<img width="1152" height="891" alt="image" src="https://github.com/user-attachments/assets/05569107-1e20-4448-b36c-c5475c979d47" />
+
 
 
 
@@ -316,7 +316,7 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
-<img width="566" height="151" alt="image" src="https://github.com/user-attachments/assets/be76c5fc-ec19-4ae0-9583-02c63a8ac869" />
+<img width="1152" height="891" alt="image" src="https://github.com/user-attachments/assets/05569107-1e20-4448-b36c-c5475c979d47" />
 
 
 Detén el backend con `Ctrl+C`.
