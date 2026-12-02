@@ -96,7 +96,9 @@ Cierra la sesión de ADMIN. Abre la URL copiada e ingresa con el usuario ECORED 
 SELECT USER FROM DUAL;
 ```
 
-El resultado debe ser `ECORED`. No continúes si aparece `ADMIN`.
+<img width="432" height="350" alt="image" src="https://github.com/user-attachments/assets/62d2c1d0-d148-43ff-a54c-22dde7aafb91" />
+
+El resultado debe es `ECORED`. 
 
 ### Paso 1.6. Crear las tablas del modelo relacional
 
@@ -112,6 +114,9 @@ erDiagram
         VARCHAR2 ciudad
         VARCHAR2 sector
     }
+```
+
+```
     MATERIALES {
         NUMBER id_material PK
         NUMBER id_empresa FK
@@ -121,6 +126,10 @@ erDiagram
         VARCHAR2 ubicacion
     }
 ```
+
+
+
+
 
 En la hoja SQL de ECORED, ejecuta el siguiente script con **Run Script**. Las tablas se crearán en su propio esquema.
 
@@ -133,6 +142,9 @@ CREATE TABLE empresas (
     sector VARCHAR2(80 CHAR) NOT NULL
 );
 
+```
+<img width="414" height="376" alt="image" src="https://github.com/user-attachments/assets/ee5c9ff6-a243-484a-abf3-567a81a275c8" />
+```
 CREATE TABLE materiales (
     id_material NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     id_empresa NUMBER NOT NULL,
@@ -144,6 +156,7 @@ CREATE TABLE materiales (
         REFERENCES empresas (id_empresa)
 );
 ```
+<img width="429" height="386" alt="image" src="https://github.com/user-attachments/assets/ca077ee2-6b75-49bd-81d4-4d63ea2f24bc" />
 
 Las claves primarias identifican los registros. La clave foránea garantiza que cada material pertenezca a una empresa existente. Oracle genera los identificadores automáticamente.
 
