@@ -316,6 +316,8 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="566" height="151" alt="image" src="https://github.com/user-attachments/assets/be76c5fc-ec19-4ae0-9583-02c63a8ac869" />
+
 
 Detén el backend con `Ctrl+C`.
 
