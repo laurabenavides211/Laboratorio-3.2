@@ -174,7 +174,8 @@ SELECT table_name FROM user_tables
 WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ```
 
-<img width="431" height="383" alt="image" src="https://github.com/user-attachments/assets/ef1aa02e-7a4b-493b-8e6b-0bdb74469304" />
+<img width="1152" height="891" alt="image" src="https://github.com/user-attachments/assets/05569107-1e20-4448-b36c-c5475c979d47" />
+
 
 
 > 🎥 **Video de apoyo:** Login con usuario ECORED y Creación de tablas.
